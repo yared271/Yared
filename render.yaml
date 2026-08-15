@@ -1,0 +1,18 @@
+services:
+  # Web Service running FitBot 24/7 on Render
+  - type: web
+    name: fitbot-telegram-24-7
+    env: node
+    plan: free
+    region: frankfurt # or oregon, ohio, singapore
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TELEGRAM_BOT_TOKEN
+        value: 8840553329:AAEjLOAQhfZsXGDgML3XgzLpqkVMVqk6_rY
+      - key: DEFAULT_CHAT_ID
+        value: "6689699811"
+      - key: GEMINI_API_KEY
+        sync: false

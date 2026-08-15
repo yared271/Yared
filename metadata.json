@@ -1,0 +1,6 @@
+{
+  "name": "FitBot Telegram - 24/7 Full Body Fitness & Workout Bot",
+  "description": "24/7 Telegram Fitness & Full Body Exercise Bot with interactive step-by-step workouts, AI workout generator, and live companion dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
